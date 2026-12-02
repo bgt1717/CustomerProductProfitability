@@ -1,0 +1,101 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+1,Pen Set 1,Office Supplies,585.37,267.25
+2,Desk 2,Furniture,784.62,416.84
+3,Desk 3,Furniture,243.54,111.08
+4,Mouse 4,Technology,876.43,543.5
+5,Keyboard 5,Technology,1434.14,1132.49
+6,Pen Set 6,Office Supplies,621.55,267.8
+7,Table 7,Furniture,341.97,143.3
+8,Mouse Pad 8,Accessories,1361.17,761.37
+9,Keyboard 9,Technology,1304.22,852.91
+10,Laptop 10,Technology,1396.18,870.22
+11,Monitor 11,Technology,706.22,560.31
+12,Pen Set 12,Office Supplies,1229.68,309.38
+13,Bookshelf 13,Furniture,1472.06,684.44
+14,Printer Paper 14,Office Supplies,1145.13,384.15
+15,Table 15,Furniture,167.23,95.65
+16,Mouse 16,Technology,115.02,83.74
+17,Table 17,Furniture,677.25,371.54
+18,Keyboard 18,Technology,389.98,234.08
+19,Folders 19,Office Supplies,1283.5,416.62
+20,Stapler 20,Office Supplies,986.95,284.01
+21,Tablet 21,Technology,963.21,662.18
+22,Webcam 22,Accessories,331.46,185.39
+23,USB Hub 23,Accessories,1452.77,771.82
+24,Chair 24,Furniture,1145.12,495.62
+25,Stapler 25,Office Supplies,1197.86,336.95
+26,Headphones 26,Accessories,312.78,119.07
+27,USB Hub 27,Accessories,1476.76,618.27
+28,Printer Paper 28,Office Supplies,1047.05,272.13
+29,Headphones 29,Accessories,374.44,181.77
+30,Headphones 30,Accessories,846.08,276.13
+31,Laptop 31,Technology,1239.4,841.2
+32,Chair 32,Furniture,1234.84,700.89
+33,Notebook 33,Office Supplies,1405.28,600.43
+34,Cabinet 34,Furniture,1205.57,727.81
+35,Webcam 35,Accessories,1178.99,508.83
+36,Cabinet 36,Furniture,381.95,236.02
+37,Mouse Pad 37,Accessories,285.45,133.19
+38,Bookshelf 38,Furniture,354.26,228.04
+39,Folders 39,Office Supplies,122.21,44.69
+40,Pen Set 40,Office Supplies,1117.92,383.18
+41,Webcam 41,Accessories,1302.54,580.93
+42,Chair 42,Furniture,1192.54,772.81
+43,Folders 43,Office Supplies,706.73,313.79
+44,Chair 44,Furniture,367.75,163.74
+45,Cabinet 45,Furniture,616.46,335.88
+46,Keyboard 46,Technology,478.54,329.14
+47,Laptop Stand 47,Accessories,1455.18,510.66
+48,Table 48,Furniture,515.45,261.71
+49,Laptop 49,Technology,263.06,167.54
+50,Laptop 50,Technology,1268.59,986.01
+51,Mouse 51,Technology,415.58,254.57
+52,Printer Paper 52,Office Supplies,686.52,258.69
+53,Cabinet 53,Furniture,1480.15,593.89
+54,Keyboard 54,Technology,740.94,553.27
+55,Webcam 55,Accessories,314.75,157.94
+56,Mouse Pad 56,Accessories,1445.57,595.99
+57,Chair 57,Furniture,377.56,232.63
+58,Mouse 58,Technology,1019.62,660.15
+59,Cabinet 59,Furniture,251.54,120.62
+60,Laptop 60,Technology,149.37,99.11
+61,USB Hub 61,Accessories,1214.65,662.41
+62,Headphones 62,Accessories,502.65,208.16
+63,Laptop 63,Technology,900.78,648.61
+64,Webcam 64,Accessories,1142.63,633.19
+65,Mouse Pad 65,Accessories,1223.44,457.35
+66,USB Hub 66,Accessories,1150.85,351.55
+67,Printer Paper 67,Office Supplies,26.23,8.15
+68,Stapler 68,Office Supplies,1402.64,521.04
+69,USB Hub 69,Accessories,1395.46,719.07
+70,Desk 70,Furniture,1465.44,777.59
+71,Folders 71,Office Supplies,289.11,85.67
+72,Laptop Stand 72,Accessories,144.25,48.13
+73,Tablet 73,Technology,1328.05,863.47
+74,Monitor 74,Technology,1351.53,916.0
+75,Stapler 75,Office Supplies,644.25,261.54
+76,Table 76,Furniture,264.5,162.85
+77,Mouse Pad 77,Accessories,968.33,404.06
+78,Laptop 78,Technology,752.7,615.19
+79,Table 79,Furniture,1080.63,700.05
+80,Chair 80,Furniture,1359.7,633.92
+81,Laptop 81,Technology,351.58,238.41
+82,Mouse 82,Technology,362.06,260.25
+83,Monitor 83,Technology,509.51,380.75
+84,Cabinet 84,Furniture,104.31,66.7
+85,Monitor 85,Technology,158.56,110.85
+86,USB Hub 86,Accessories,1391.86,831.98
+87,Laptop Stand 87,Accessories,376.83,202.12
+88,Headphones 88,Accessories,918.6,308.0
+89,Pen Set 89,Office Supplies,522.39,161.82
+90,Stapler 90,Office Supplies,430.36,124.99
+91,Stapler 91,Office Supplies,1279.37,357.06
+92,Pen Set 92,Office Supplies,1304.06,425.34
+93,Keyboard 93,Technology,272.68,205.3
+94,Monitor 94,Technology,211.8,167.25
+95,Table 95,Furniture,486.53,294.98
+96,Monitor 96,Technology,766.57,499.16
+97,Mouse Pad 97,Accessories,1405.63,421.83
+98,Pen Set 98,Office Supplies,980.55,436.53
+99,Bookshelf 99,Furniture,1135.07,538.41
+100,Laptop 100,Technology,1177.3,775.12

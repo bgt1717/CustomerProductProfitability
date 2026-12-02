@@ -1,0 +1,6 @@
+pandas
+numpy
+pyodbc
+matplotlib
+seaborn
+python-dotenv
