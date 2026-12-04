@@ -2,6 +2,9 @@ Customer & Product Profitability Analysis
 
 A data analytics project focused on evaluating customer purchasing behavior, product performance, revenue, and profitability. This project uses SQL Server, Python, Pandas, and Power BI to transform raw sales data into meaningful business insights and interactive visualizations.
 
+Live Dashboard:
+https://app.powerbi.com/view?r=eyJrIjoiMWI4Y2Q5NzQtOTg5MS00OGMzLWFlMDktMThlNmExOGFjZWIxIiwidCI6IjI5YmJhNDE5LWUzYTUtNGVjZS1iMDBhLTc5NzUxMWQwMDdiNyJ9
+
 Technologies Used:
 - Database: SQL Server
 - Data Analysis: Python, Pandas
